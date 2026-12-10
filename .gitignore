@@ -1,0 +1,49 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+.envrc
+.streamlit/secrets.toml
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Local environments, caches and build output
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage*
+htmlcov/
+build/
+dist/
+*.egg-info/
+.DS_Store
+.idea/
+.vscode/
+
+# Learner records, exports, temporary files and backups
+runtime/
+logs/
+*.log
+*.sqlite*
+*.db
+*.db-*
+*.dump
+*.bak
+*.tmp
+*.zip
+*.tar.gz
+!datasets/demo.sqlite3
+
+# Downloaded model weights
+*.gguf
+*.ggml
+*.safetensors
+*.onnx
+*.pt
+*.pth
