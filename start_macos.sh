@@ -13,7 +13,7 @@ launch() {
         stop|status) exec "$python_executable" scripts/macos_service.py "$@" ;;
         *)
             "$python_executable" -m database init
-            exec "$python_executable" -m streamlit run app.py "$@" ;;
+            exec "$python_executable" -m streamlit run app.py --server.address 127.0.0.1 --server.port 8502 "$@" ;;
     esac
 }
 

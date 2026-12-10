@@ -1,10 +1,36 @@
 import os
 import subprocess
+import tomllib
 from pathlib import Path
 
 import pytest
 
 ROOT = Path(__file__).resolve().parents[1]
+
+
+def test_shared_config_leaves_network_settings_to_host():
+    with (ROOT / ".streamlit" / "config.toml").open("rb") as config:
+        server = tomllib.load(config)["server"]
+    assert {"address", "port"}.isdisjoint(server)
+
+
+def test_macos_foreground_launcher_passes_local_defaults_then_overrides(tmp_path, monkeypatch):
+    interpreter = tmp_path / "python"
+    interpreter.write_text('#!/bin/sh\nif [ "$2" = streamlit ]; then printf "%s\\n" "$@"; fi\n')
+    interpreter.chmod(0o755)
+    monkeypatch.setenv("LEARNING_GAP_PYTHON", str(interpreter))
+    launch = subprocess.run(["sh", "start_macos.sh", "--server.port", "18502"], cwd=ROOT,
+                            capture_output=True, text=True, check=True)
+    assert launch.stdout.splitlines() == [
+        "-m", "streamlit", "run", "app.py", "--server.address", "127.0.0.1",
+        "--server.port", "8502", "--server.port", "18502",
+    ]
+
+
+def test_windows_launch_commands_keep_local_defaults():
+    commands = [line.split("run app.py ", 1)[1] for line in (ROOT / "start_windows.bat").read_text().splitlines()
+                if "-m streamlit run app.py " in line]
+    assert commands == ["--server.address 127.0.0.1 --server.port 8502 %*"] * 2
 
 
 def test_launcher_prefers_usable_python_312(tmp_path, monkeypatch):

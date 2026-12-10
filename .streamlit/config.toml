@@ -15,9 +15,7 @@ secondaryBackgroundColor = "#1F2937"
 textColor = "#F9FAFB"
 
 [server]
-port = 8502
 maxUploadSize = 2
-address = "127.0.0.1"
 headless = true
 fileWatcherType = "none"
 

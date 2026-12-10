@@ -31,7 +31,7 @@ if "%~1"=="--print-python" (
     exit /b %errorlevel%
 )
 py -3.12 -m database init || exit /b 1
-py -3.12 -m streamlit run app.py %*
+py -3.12 -m streamlit run app.py --server.address 127.0.0.1 --server.port 8502 %*
 exit /b %errorlevel%
 
 :launch
@@ -40,5 +40,5 @@ if "%~1"=="--print-python" (
     exit /b %errorlevel%
 )
 "%GAP_PY%" -m database init || exit /b 1
-"%GAP_PY%" -m streamlit run app.py %*
+"%GAP_PY%" -m streamlit run app.py --server.address 127.0.0.1 --server.port 8502 %*
 exit /b %errorlevel%

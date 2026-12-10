@@ -140,6 +140,7 @@ Local generation uses LEARNING_GAP_AI_PROVIDER=ollama and LEARNING_GAP_OLLAMA_MO
 
 | Requirement | Implementation and verification |
 | --- | --- |
+| Deployment and local startup | Community Cloud controls the server address and port. The macOS and Windows launchers use `127.0.0.1:8502`. [Launcher regression tests](../tests/test_launcher.py) cover the shared configuration and both launchers. |
 | 1. Investigate repetition | The previous ZIP reproduced numeric variants and repeated families. The matched matrix above isolates the selection problem from fixed-level filtering. |
 | 2. LLM-assisted generation | Question author and provider adapters produce a compositional query. Real Ollama, malformed output, explicit hosted opt-in, unavailable provider and deterministic fallback were exercised. |
 | 3. Difficulty | Separate cognitive operations at each level and scaffolds for demanding Easy calculations. Each fixed-level delivery was checked. Empirical learner difficulty requires representative student outcomes. |
