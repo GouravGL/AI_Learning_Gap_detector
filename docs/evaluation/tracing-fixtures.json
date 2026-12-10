@@ -1,0 +1,222 @@
+{
+  "models": {
+    "Overall score": {
+      "log_loss": 0.6751634138651075,
+      "brier": 0.24064044004536392,
+      "auc": 0.5669014084507042,
+      "calibration": [
+        {
+          "predicted": 0.2,
+          "observed": 1.0
+        },
+        {
+          "predicted": 0.328059021179322,
+          "observed": 0.5428571428571428
+        },
+        {
+          "predicted": 0.5254675382789442,
+          "observed": 0.625
+        },
+        {
+          "predicted": 0.6777504199117094,
+          "observed": 0.71875
+        },
+        {
+          "predicted": 0.8265087044853769,
+          "observed": 0.8461538461538461
+        }
+      ],
+      "accuracy": 0.5944700460829493
+    },
+    "Concept score": {
+      "log_loss": 0.6378504810986354,
+      "brier": 0.2234646164746834,
+      "auc": 0.6737558685446009,
+      "calibration": [
+        {
+          "predicted": 0.2,
+          "observed": 1.0
+        },
+        {
+          "predicted": 0.3270833333333334,
+          "observed": 0.48214285714285715
+        },
+        {
+          "predicted": 0.5139646869983949,
+          "observed": 0.6292134831460674
+        },
+        {
+          "predicted": 0.7125256016385048,
+          "observed": 0.8064516129032258
+        },
+        {
+          "predicted": 0.8422619047619047,
+          "observed": 0.875
+        }
+      ],
+      "accuracy": 0.6497695852534562
+    },
+    "BKT": {
+      "log_loss": 0.5921939979438422,
+      "brier": 0.20340207215476463,
+      "auc": 0.7110798122065727,
+      "calibration": [
+        {
+          "predicted": 0.3571803822366628,
+          "observed": 0.46153846153846156
+        },
+        {
+          "predicted": 0.46452434255601976,
+          "observed": 0.5443037974683544
+        },
+        {
+          "predicted": 0.7162186425132668,
+          "observed": 0.74
+        },
+        {
+          "predicted": 0.866567431531894,
+          "observed": 0.8979591836734694
+        }
+      ],
+      "accuracy": 0.6728110599078341
+    },
+    "Experimental DKT": {
+      "log_loss": 0.6851257410360586,
+      "brier": 0.2459948498076678,
+      "auc": 0.4949295774647887,
+      "calibration": [
+        {
+          "predicted": 0.514690203471908,
+          "observed": 0.6543778801843319
+        }
+      ],
+      "accuracy": 0.5898617511520737
+    }
+  },
+  "students": {
+    "train": 22,
+    "validation": 7,
+    "test": 7
+  },
+  "interactions": 1152,
+  "training_concepts": 8,
+  "positive_outcomes": 666,
+  "test_scored": 217,
+  "unknown_test_concepts": 0,
+  "seed": 42,
+  "dkt_epoch": 6,
+  "bkt_parameters": {
+    "arrays": {
+      "initial": 0.35,
+      "learn": 0.25,
+      "guess": 0.2,
+      "slip": 0.15
+    },
+    "functions": {
+      "initial": 0.35,
+      "learn": 0.1,
+      "guess": 0.2,
+      "slip": 0.15
+    },
+    "operators": {
+      "initial": 0.35,
+      "learn": 0.1,
+      "guess": 0.3,
+      "slip": 0.08
+    },
+    "loops": {
+      "initial": 0.15,
+      "learn": 0.25,
+      "guess": 0.2,
+      "slip": 0.08
+    },
+    "structures": {
+      "initial": 0.35,
+      "learn": 0.25,
+      "guess": 0.2,
+      "slip": 0.08
+    },
+    "variables": {
+      "initial": 0.35,
+      "learn": 0.1,
+      "guess": 0.3,
+      "slip": 0.15
+    },
+    "conditionals": {
+      "initial": 0.15,
+      "learn": 0.25,
+      "guess": 0.3,
+      "slip": 0.15
+    },
+    "pointers": {
+      "initial": 0.35,
+      "learn": 0.25,
+      "guess": 0.2,
+      "slip": 0.08
+    }
+  },
+  "bkt_defaults": {
+    "initial": 0.2,
+    "learn": 0.2,
+    "guess": 0.25,
+    "slip": 0.1
+  },
+  "dkt_losses": [
+    {
+      "epoch": 1,
+      "train": 0.6922667443010617,
+      "validation": 0.6930850536183548
+    },
+    {
+      "epoch": 2,
+      "train": 0.690913443734425,
+      "validation": 0.6928886013486808
+    },
+    {
+      "epoch": 3,
+      "train": 0.689669679398287,
+      "validation": 0.6927381280548875
+    },
+    {
+      "epoch": 4,
+      "train": 0.6885296926841535,
+      "validation": 0.6926362311219713
+    },
+    {
+      "epoch": 5,
+      "train": 0.6874608286349619,
+      "validation": 0.692581432333481
+    },
+    {
+      "epoch": 6,
+      "train": 0.6864721264676641,
+      "validation": 0.6925679809817425
+    },
+    {
+      "epoch": 7,
+      "train": 0.685554327934574,
+      "validation": 0.692583637176369
+    },
+    {
+      "epoch": 8,
+      "train": 0.6847053262572873,
+      "validation": 0.6926249665076822
+    },
+    {
+      "epoch": 9,
+      "train": 0.6839133466810206,
+      "validation": 0.692694496332494
+    },
+    {
+      "epoch": 10,
+      "train": 0.6831787590736557,
+      "validation": 0.6927822871758782
+    },
+    {
+      "epoch": 11,
+      "train": 0.6824935708285481,
+      "validation": 0.6928842696521041
+    }
+  ],
+  "source": "Bundled synthetic fixture"
+}

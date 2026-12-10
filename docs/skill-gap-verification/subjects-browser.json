@@ -1,0 +1,107 @@
+[
+  {
+    "subject": "C Programming",
+    "topic": "arrays",
+    "viewport": [
+      360,
+      800
+    ],
+    "responses": 24,
+    "conversation_turns": 8,
+    "learner_pages": 5,
+    "retention": "pending",
+    "fresh_app_login": true,
+    "page_errors": [],
+    "failed_http": [],
+    "milestones_seconds": {
+      "registered_selected_studied": 6.142,
+      "fifteen_easy_dialogue_and_followup": 14.892,
+      "more_medium_hard_mastery_and_login": 21.243
+    },
+    "elapsed_seconds": 28.09
+  },
+  {
+    "subject": "Python Programming",
+    "topic": "py-slices",
+    "viewport": [
+      390,
+      844
+    ],
+    "responses": 24,
+    "conversation_turns": 8,
+    "learner_pages": 5,
+    "retention": "pending",
+    "fresh_app_login": true,
+    "page_errors": [],
+    "failed_http": [],
+    "milestones_seconds": {
+      "registered_selected_studied": 8.192,
+      "fifteen_easy_dialogue_and_followup": 18.155,
+      "more_medium_hard_mastery_and_login": 25.029
+    },
+    "elapsed_seconds": 32.43
+  },
+  {
+    "subject": "Database Management Systems",
+    "topic": "db-null",
+    "viewport": [
+      768,
+      1024
+    ],
+    "responses": 24,
+    "conversation_turns": 8,
+    "learner_pages": 5,
+    "retention": "pending",
+    "fresh_app_login": true,
+    "page_errors": [],
+    "failed_http": [],
+    "milestones_seconds": {
+      "registered_selected_studied": 8.171,
+      "fifteen_easy_dialogue_and_followup": 16.923,
+      "more_medium_hard_mastery_and_login": 22.565
+    },
+    "elapsed_seconds": 28.83
+  },
+  {
+    "subject": "Machine Learning",
+    "topic": "ml-split",
+    "viewport": [
+      1366,
+      768
+    ],
+    "responses": 24,
+    "conversation_turns": 8,
+    "learner_pages": 5,
+    "retention": "pending",
+    "fresh_app_login": true,
+    "page_errors": [],
+    "failed_http": [],
+    "milestones_seconds": {
+      "registered_selected_studied": 5.285,
+      "fifteen_easy_dialogue_and_followup": 14.41,
+      "more_medium_hard_mastery_and_login": 20.66
+    },
+    "elapsed_seconds": 27.63
+  },
+  {
+    "subject": "Computer Networks",
+    "topic": "net-tcp",
+    "viewport": [
+      1920,
+      1080
+    ],
+    "responses": 24,
+    "conversation_turns": 8,
+    "learner_pages": 5,
+    "retention": "pending",
+    "fresh_app_login": true,
+    "page_errors": [],
+    "failed_http": [],
+    "milestones_seconds": {
+      "registered_selected_studied": 5.955,
+      "fifteen_easy_dialogue_and_followup": 14.459,
+      "more_medium_hard_mastery_and_login": 19.547
+    },
+    "elapsed_seconds": 24.65
+  }
+]

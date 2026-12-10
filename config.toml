@@ -1,0 +1,25 @@
+[learning]
+progression_items = 3
+minimum_items = 5
+recent_items = 12
+significant_below = 0.50
+revision_below = 0.70
+verification_ready = 0.70
+minimum_wrong_items = 2
+interval_level = 0.95
+high_confidence = 4
+low_confidence = 2
+quick_seconds = 8
+repeated_misconception_items = 2
+verification_items = 3
+verification_pass = 0.80
+retention_items = 3
+retention_pass = 0.80
+retention_days = 7
+adaptive_items = 5
+diagnostic_items = 6
+strong_above = 0.85
+bkt_initial = 0.20
+bkt_learn = 0.20
+bkt_guess = 0.25
+bkt_slip = 0.10

@@ -1,0 +1,172 @@
+{
+  "legacy_items_reviewed": 680,
+  "legacy_structural_invalid": 0,
+  "legacy_missing_explanations": 0,
+  "legacy_missing_tags": 0,
+  "legacy_distinct_verbatim_prompts": 680,
+  "legacy_c_programs_reframed": 400,
+  "legacy_single_pattern_supplemental_items_retired": 280,
+  "legacy_supplemental_answer_keys_checked": 280,
+  "legacy_knn_items_with_answer_count_in_stem": 14,
+  "active_items": 1156,
+  "new_item_ids_excluding_revisions": 756,
+  "families": 596,
+  "subjects": {
+    "C": 496,
+    "PY": 165,
+    "DB": 165,
+    "ML": 165,
+    "NET": 165
+  },
+  "topics": {
+    "arrays": {
+      "questions": 62,
+      "families": 22
+    },
+    "conditionals": {
+      "questions": 62,
+      "families": 22
+    },
+    "db-cardinality": {
+      "questions": 33,
+      "families": 21
+    },
+    "db-groups": {
+      "questions": 33,
+      "families": 21
+    },
+    "db-joins": {
+      "questions": 33,
+      "families": 21
+    },
+    "db-null": {
+      "questions": 33,
+      "families": 21
+    },
+    "db-transactions": {
+      "questions": 33,
+      "families": 21
+    },
+    "functions": {
+      "questions": 62,
+      "families": 22
+    },
+    "loops": {
+      "questions": 62,
+      "families": 22
+    },
+    "ml-errors": {
+      "questions": 33,
+      "families": 21
+    },
+    "ml-knn": {
+      "questions": 33,
+      "families": 21
+    },
+    "ml-loss": {
+      "questions": 33,
+      "families": 21
+    },
+    "ml-scale": {
+      "questions": 33,
+      "families": 21
+    },
+    "ml-split": {
+      "questions": 33,
+      "families": 21
+    },
+    "net-bytes": {
+      "questions": 33,
+      "families": 21
+    },
+    "net-delay": {
+      "questions": 33,
+      "families": 21
+    },
+    "net-prefix": {
+      "questions": 33,
+      "families": 21
+    },
+    "net-tcp": {
+      "questions": 33,
+      "families": 21
+    },
+    "net-window": {
+      "questions": 33,
+      "families": 21
+    },
+    "operators": {
+      "questions": 62,
+      "families": 22
+    },
+    "pointers": {
+      "questions": 62,
+      "families": 22
+    },
+    "py-arithmetic": {
+      "questions": 33,
+      "families": 21
+    },
+    "py-functions": {
+      "questions": 33,
+      "families": 21
+    },
+    "py-index": {
+      "questions": 33,
+      "families": 21
+    },
+    "py-ranges": {
+      "questions": 33,
+      "families": 21
+    },
+    "py-slices": {
+      "questions": 33,
+      "families": 21
+    },
+    "structures": {
+      "questions": 62,
+      "families": 22
+    },
+    "variables": {
+      "questions": 62,
+      "families": 22
+    }
+  },
+  "bloom": {
+    "Apply": 714,
+    "Analyze": 376,
+    "Understand": 56,
+    "Remember": 4,
+    "Evaluate": 6
+  },
+  "types": {
+    "Code output prediction": 614,
+    "Practical application": 150,
+    "Numerical problem solving": 156,
+    "Scenario-based reasoning": 140,
+    "Comparison": 17,
+    "Conceptual understanding": 60,
+    "Misconception-targeted": 13,
+    "Logical reasoning": 2,
+    "Code debugging": 2,
+    "Error identification": 2
+  },
+  "purposes": {
+    "guided": 216,
+    "diagnostic": 292,
+    "verification": 324,
+    "retention": 324
+  },
+  "difficulty": {
+    "1": 248,
+    "2": 605,
+    "3": 303
+  },
+  "verification": {
+    "c": 464,
+    "python": 150,
+    "sql": 150,
+    "independently calculated numerical key": 240,
+    "authored qualitative key": 152
+  }
+}

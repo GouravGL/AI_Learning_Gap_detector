@@ -1,0 +1,7 @@
+student_code,concept,gap,relevant_concepts,misconception,adaptive_topic,verification_pass,retention_pass
+mixed,variables,false,,,,,
+mixed,loops,true,conditionals|operators|loops,Miscounts a range boundary,conditionals,false,
+strong,operators,false,,(none),operators,true,true
+sparse,functions,true,,,,,
+weak,arrays,true,arrays|conditionals|operators|variables,Uses one-based indexing,conditionals,,
+weak,loops,false,,,,,

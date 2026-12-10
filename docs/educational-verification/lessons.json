@@ -1,0 +1,446 @@
+{
+  "synthetic": true,
+  "independent_educator_rating": null,
+  "classroom_effectiveness": null,
+  "cases": [
+    {
+      "topic": "arrays",
+      "level": 1,
+      "question": "concept-v1-arrays-1-0-3",
+      "answer": "6",
+      "selected": "3",
+      "difficulty_rationale": "Translate one zero-based index to an initialized slot.",
+      "worked_steps": [
+        "The initializers evaluate to [3, 6, 4] at indices 0, 1 and 2.",
+        "Index 1 selects the second initializer, 6.",
+        "printf reads that slot and prints 6."
+      ],
+      "choice_feedback": "3 starts at index 0. The print call reads index 1.",
+      "beginner_example": "In int a[4]={8,3}, slots 0 and 1 hold 8 and 3. The remaining initialized-array slots hold 0.",
+      "transfer_prompt": "Three boxes in a C array hold 8, 2 and 6. Which value is in the box labeled index 1?",
+      "follow_up": "concept-v1-arrays-1-1-3",
+      "checks": {
+        "answer_key": true,
+        "selected_choice": true,
+        "worked_steps": true,
+        "beginner_support": true,
+        "misconception_caution": true,
+        "different_representation": true,
+        "context": true,
+        "difficulty": true,
+        "independent_follow_up": true
+      },
+      "seconds": 0.043
+    },
+    {
+      "topic": "arrays",
+      "level": 2,
+      "question": "concept-v1-arrays-2-0-3",
+      "answer": "9",
+      "selected": "3",
+      "difficulty_rationale": "Follow a read, a write and the later sum.",
+      "worked_steps": [
+        "The array starts as [3, 2, 4].",
+        "a[1] += a[0] replaces its 2 with 2 + 3 = 5; a[2] is the unchanged last slot, holding 4.",
+        "Add 5 and 4 to get 9."
+      ],
+      "choice_feedback": "3 starts at index 0. The print call reads index 1 after updating it, then adds index 2.",
+      "beginner_example": "In int a[4]={8,3}, slots 0 and 1 hold 8 and 3. The remaining initialized-array slots hold 0.",
+      "transfer_prompt": "Three boxes in a C array hold 8, 2 and 6. Which value is in the box labeled index 1?",
+      "follow_up": "concept-v1-arrays-2-1-3",
+      "checks": {
+        "answer_key": true,
+        "selected_choice": true,
+        "worked_steps": true,
+        "beginner_support": true,
+        "misconception_caution": true,
+        "different_representation": true,
+        "context": true,
+        "difficulty": true,
+        "independent_follow_up": true
+      },
+      "seconds": 0.035
+    },
+    {
+      "topic": "arrays",
+      "level": 3,
+      "question": "concept-v1-arrays-3-20-3",
+      "answer": "i < 3 && a[i] != key",
+      "selected": "a[i] != key && i < 3",
+      "difficulty_rationale": "Repair the condition on the unsuccessful search path.",
+      "worked_steps": [
+        "Legal indices run from zero through the length minus one.",
+        "C evaluates the left operand of && first. If it is false, the right operand is skipped.",
+        "Check the index before reading the array so the final unsuccessful search stops safely."
+      ],
+      "choice_feedback": "One possible misunderstanding: Reads the array before checking the bound.",
+      "beginner_example": "A C program searches a sorted array of 4 integers. No element equals key. Which condition safely stops the loop before an out-of-bounds read? The index i starts at zero and increases by one each time.\n\nLegal indices run from zero through the length minus one. C evaluates the left operand of && first. If it is false, the right operand is skipped. Check the index before reading the array so the final unsuccessful search stops safely.",
+      "transfer_prompt": "Three boxes in a C array hold 8, 2 and 6. Which value is in the box labeled index 1?",
+      "follow_up": "studio-arrays-31-0",
+      "checks": {
+        "answer_key": true,
+        "selected_choice": true,
+        "worked_steps": true,
+        "beginner_support": true,
+        "misconception_caution": true,
+        "different_representation": true,
+        "context": true,
+        "difficulty": true,
+        "independent_follow_up": true
+      },
+      "seconds": 0.038
+    },
+    {
+      "topic": "py-arithmetic",
+      "level": 1,
+      "question": "concept-v1-py-arithmetic-1-20-3",
+      "answer": "2",
+      "selected": "3",
+      "difficulty_rationale": "Wrap one displacement around a fixed cycle.",
+      "worked_steps": [
+        "A remainder with a positive divisor lies in 0 through 4.",
+        "The floor quotient is -1.",
+        "Subtract five times that quotient from −3 to get 2."
+      ],
+      "choice_feedback": "One possible misunderstanding: Moves forward in time.",
+      "beginner_example": "A timer starts at minute 0 of a 5-minute repeating cycle. What does Python print when looking back 4 minutes?\n\n```python\nprint((-4) % 5)\n```\n\nA remainder with a positive divisor lies in 0 through 4. The floor quotient is -1. Subtract five times that quotient from −4 to get 1.",
+      "transfer_prompt": "On a five-position cycle, start at zero and move back one step. What is Python's (-1) % 5?",
+      "follow_up": "concept-v1-py-arithmetic-1-0-3",
+      "checks": {
+        "answer_key": true,
+        "selected_choice": true,
+        "worked_steps": true,
+        "beginner_support": true,
+        "misconception_caution": true,
+        "different_representation": true,
+        "context": true,
+        "difficulty": true,
+        "independent_follow_up": true
+      },
+      "seconds": 0.04
+    },
+    {
+      "topic": "py-ranges",
+      "level": 2,
+      "question": "concept-v1-py-ranges-2-20-3",
+      "answer": "2",
+      "selected": "0",
+      "difficulty_rationale": "Distinguish exhaustion from early loop exit.",
+      "worked_steps": [
+        "The range runs from 0 through 2.",
+        "The loop else executes only on normal exhaustion. A break skips it.",
+        "Here the loop finishes and assigns the final value to last."
+      ],
+      "choice_feedback": "One possible misunderstanding: Uses the first value without tracing the assignment.",
+      "beginner_example": "A loop uses an else clause to record whether it exhausted the search. What does it print?\n\n```python\nlast = -1\nfor value in range(4):\n    if value == 4:\n        break\nelse:\n    last = value\nprint(last)\n```\n\nThe range runs from 0 through 3. The loop else executes only on normal exhaustion. A break skips it. Here the loop finishes and assigns the final value to last.",
+      "transfer_prompt": "Place a marker on every value in range(2, 6, 2). Is there a marker on 6?",
+      "follow_up": "studio-py-ranges-3-0",
+      "checks": {
+        "answer_key": true,
+        "selected_choice": true,
+        "worked_steps": true,
+        "beginner_support": true,
+        "misconception_caution": true,
+        "different_representation": true,
+        "context": true,
+        "difficulty": true,
+        "independent_follow_up": true
+      },
+      "seconds": 0.044
+    },
+    {
+      "topic": "py-index",
+      "level": 3,
+      "question": "concept-v1-py-index-3-20-3",
+      "answer": "103",
+      "selected": "99",
+      "difficulty_rationale": "Trace iterator position and a changing list.",
+      "worked_steps": [
+        "Removing 3 shifts 4 into index zero, but the iterator next visits index one.",
+        "The value at index one is now 5, which is also removed.",
+        "The surviving numbers are 4 and 99, whose sum is 103."
+      ],
+      "choice_feedback": "One possible misunderstanding: Assumes every original element was visited.",
+      "beginner_example": "A programmer meant to remove all values below 20. Trace what this loop actually prints.\n\n```python\nitems = [4, 5, 6, 99]\nfor value in items:\n    if value < 20:\n        items.remove(value)\nprint(sum(items))\n```\n\nRemoving 4 shifts 5 into index zero, but the iterator next visits index one. The value at index one is now 6, which is also removed. The surviving numbers are 5 and 99, whose sum is 104.",
+      "transfer_prompt": "Two Python names point to the same list. You append 4 through the second name. Does the first see 4?",
+      "follow_up": "concept-v1-py-index-3-0-3",
+      "checks": {
+        "answer_key": true,
+        "selected_choice": true,
+        "worked_steps": true,
+        "beginner_support": true,
+        "misconception_caution": true,
+        "different_representation": true,
+        "context": true,
+        "difficulty": true,
+        "independent_follow_up": true
+      },
+      "seconds": 0.042
+    },
+    {
+      "topic": "db-null",
+      "level": 1,
+      "question": "concept-v1-db-null-1-20-3",
+      "answer": "1",
+      "selected": "3",
+      "difficulty_rationale": "Apply the truth rule for a missing value.",
+      "worked_steps": [
+        "For a NULL reading the comparison is UNKNOWN; WHERE keeps only TRUE.",
+        "Both zeros fail the comparison.",
+        "The one reading of 8 passes."
+      ],
+      "choice_feedback": "One possible misunderstanding: Counts missing readings.",
+      "beginner_example": "A table contains 4 NULL readings, two readings of 0 and one reading of 8. How many rows satisfy WHERE reading <> 0?\n\nFor a NULL reading the comparison is UNKNOWN; WHERE keeps only TRUE. Both zeros fail the comparison. The one reading of 8 passes.",
+      "transfer_prompt": "A column contains 5, NULL and 0. What does COUNT(column) return?",
+      "follow_up": "concept-v1-db-null-1-0-3",
+      "checks": {
+        "answer_key": true,
+        "selected_choice": true,
+        "worked_steps": true,
+        "beginner_support": true,
+        "misconception_caution": true,
+        "different_representation": true,
+        "context": true,
+        "difficulty": true,
+        "independent_follow_up": true
+      },
+      "seconds": 0.04
+    },
+    {
+      "topic": "db-groups",
+      "level": 2,
+      "question": "concept-v1-db-groups-2-20-3",
+      "answer": "0",
+      "selected": "1",
+      "difficulty_rationale": "Trace the input to a grouped filter.",
+      "worked_steps": [
+        "Filter individual orders before forming groups.",
+        "Each of the 3 shops has only its 6-unit order left.",
+        "Each surviving group has count one, so none meets the threshold."
+      ],
+      "choice_feedback": "One possible misunderstanding: Reports the count per surviving input group.",
+      "beginner_example": "There are 4 shops. Each shop has two orders for 2 units and one order for 6 units. The query filters quantity > 2, groups by shop and keeps groups with COUNT(*) >= 2. How many shops appear?\n\nFilter individual orders before forming groups. Each of the 4 shops has only its 6-unit order left. Each surviving group has count one, so none meets the threshold.",
+      "transfer_prompt": "Two orders from Kim and one from Lee are grouped by customer. How many group rows appear before HAVING?",
+      "follow_up": "studio-db-groups-3-0",
+      "checks": {
+        "answer_key": true,
+        "selected_choice": true,
+        "worked_steps": true,
+        "beginner_support": true,
+        "misconception_caution": true,
+        "different_representation": true,
+        "context": true,
+        "difficulty": true,
+        "independent_follow_up": true
+      },
+      "seconds": 0.034
+    },
+    {
+      "topic": "db-joins",
+      "level": 3,
+      "question": "concept-v1-db-joins-3-20-3",
+      "answer": "4",
+      "selected": "2",
+      "difficulty_rationale": "Combine predicate placement, one-to-many matches and outer-row preservation.",
+      "worked_steps": [
+        "Customer 1 contributes two matching rows.",
+        "Each of the other 2 customers contributes one NULL-extended row.",
+        "COUNT(*) includes both kinds of rows: 2 + 2 = 4."
+      ],
+      "choice_feedback": "One possible misunderstanding: Treats the ON condition as a post-join filter.",
+      "beginner_example": "A database has 4 customers. Only customer 1 has orders: two open and one closed. A LEFT JOIN puts status = 'open' in its ON clause. How many rows does SELECT COUNT(*) count after the join?\n\nCustomer 1 contributes two matching rows. Each of the other 3 customers contributes one NULL-extended row. COUNT(*) includes both kinds of rows: 2 + 3 = 5.",
+      "transfer_prompt": "In a LEFT JOIN, a customer has no matching order. What happens to the customer row?",
+      "follow_up": "concept-v1-db-joins-3-0-3",
+      "checks": {
+        "answer_key": true,
+        "selected_choice": true,
+        "worked_steps": true,
+        "beginner_support": true,
+        "misconception_caution": true,
+        "different_representation": true,
+        "context": true,
+        "difficulty": true,
+        "independent_follow_up": true
+      },
+      "seconds": 0.045
+    },
+    {
+      "topic": "ml-split",
+      "level": 1,
+      "question": "concept-v1-ml-split-1-20-3",
+      "answer": "0",
+      "selected": "6",
+      "difficulty_rationale": "Distinguish an observation from the person it represents.",
+      "worked_steps": [
+        "There are 3 test readings from 3 people.",
+        "Find the intersection of the patient IDs. Every test ID occurs in training.",
+        "To measure generalization to new people, assign all readings for a person to the same partition."
+      ],
+      "choice_feedback": "One possible misunderstanding: Counts the complete dataset.",
+      "beginner_example": "A lab collected two readings from each of 4 people. Its goal is to predict for new people. One reading per person goes into training and the other into testing. How many test people are unseen in training?\n\nThere are 4 test readings from 4 people. Find the intersection of the patient IDs. Every test ID occurs in training. To measure generalization to new people, assign all readings for a person to the same partition.",
+      "transfer_prompt": "You want to predict for people never seen during training. May two visits by the same person be split between train and test?",
+      "follow_up": "concept-v1-ml-split-1-0-3",
+      "checks": {
+        "answer_key": true,
+        "selected_choice": true,
+        "worked_steps": true,
+        "beginner_support": true,
+        "misconception_caution": true,
+        "different_representation": true,
+        "context": true,
+        "difficulty": true,
+        "independent_follow_up": true
+      },
+      "seconds": 0.042
+    },
+    {
+      "topic": "ml-errors",
+      "level": 2,
+      "question": "concept-v1-ml-errors-2-20-3",
+      "answer": "10",
+      "selected": "3",
+      "difficulty_rationale": "Track new and old alerts through a threshold change.",
+      "worked_steps": [
+        "Keep the original six alerts.",
+        "Add 3 additional true alerts and one additional false alert.",
+        "The review queue has 6 + 3 + 1 = 10 entries."
+      ],
+      "choice_feedback": "One possible misunderstanding: Counts only false positives.",
+      "beginner_example": "A classifier first detects 4 positives and raises 2 false alarms. A lower threshold adds 4 true alerts and 1 false alert. How many alerts must a reviewer now inspect?\n\nKeep the original six alerts. Add 4 additional true alerts and one additional false alert. The review queue has 6 + 4 + 1 = 11 entries.",
+      "transfer_prompt": "Of five actual positive cases, a model finds four. Which rate can you compute from that information alone?",
+      "follow_up": "studio-ml-errors-3-0",
+      "checks": {
+        "answer_key": true,
+        "selected_choice": true,
+        "worked_steps": true,
+        "beginner_support": true,
+        "misconception_caution": true,
+        "different_representation": true,
+        "context": true,
+        "difficulty": true,
+        "independent_follow_up": true
+      },
+      "seconds": 0.038
+    },
+    {
+      "topic": "ml-knn",
+      "level": 3,
+      "question": "concept-v1-ml-knn-3-20-3",
+      "answer": "Blue then Red",
+      "selected": "Red then Red",
+      "difficulty_rationale": "Compare weighted and unweighted classifiers on identical neighbours.",
+      "worked_steps": [
+        "Uniform voting gives Blue 3 votes against one Red.",
+        "The weighted Red total is 1. The weighted Blue total is 3/5.",
+        "The weighted prediction is Red."
+      ],
+      "choice_feedback": "One possible misunderstanding: Uses only the nearest point in both decisions.",
+      "beginner_example": "A query has one Red neighbor at distance 1 and 4 Blue neighbors each at distance 5. Use all those neighbors. Compare the predicted class under uniform votes and under inverse-distance weights (1/d). Choose the pair in that order.\n\nUniform voting gives Blue 4 votes against one Red. The weighted Red total is 1. The weighted Blue total is 4/5. The weighted prediction is Red.",
+      "transfer_prompt": "Three equally weighted nearest neighbors have labels Red, Blue and Blue. Which class wins?",
+      "follow_up": "concept-v1-ml-knn-3-0-3",
+      "checks": {
+        "answer_key": true,
+        "selected_choice": true,
+        "worked_steps": true,
+        "beginner_support": true,
+        "misconception_caution": true,
+        "different_representation": true,
+        "context": true,
+        "difficulty": true,
+        "independent_follow_up": true
+      },
+      "seconds": 0.044
+    },
+    {
+      "topic": "net-bytes",
+      "level": 1,
+      "question": "concept-v1-net-bytes-1-20-3",
+      "answer": "72",
+      "selected": "24",
+      "difficulty_rationale": "Compare decimal and binary labels in bytes.",
+      "worked_steps": [
+        "Compare the readings in bytes.",
+        "One KiB exceeds one kB by 1,024 − 1,000 = 24 bytes.",
+        "For 3 units, the difference is 3 × 24 = 72 bytes."
+      ],
+      "choice_feedback": "One possible misunderstanding: Compares only one unit.",
+      "beginner_example": "Two instruments report file sizes. One reads 4 kB, using 1,000 bytes per kB. The other reads 4 KiB, using 1,024 bytes per KiB. By how many bytes is the second reading larger?\n\nCompare the readings in bytes. One KiB exceeds one kB by 1,024 − 1,000 = 24 bytes. For 4 units, the difference is 4 × 24 = 96 bytes.",
+      "transfer_prompt": "A link sends one byte in one second. How many bits per second is that?",
+      "follow_up": "concept-v1-net-bytes-1-0-3",
+      "checks": {
+        "answer_key": true,
+        "selected_choice": true,
+        "worked_steps": true,
+        "beginner_support": true,
+        "misconception_caution": true,
+        "different_representation": true,
+        "context": true,
+        "difficulty": true,
+        "independent_follow_up": true
+      },
+      "seconds": 0.034
+    },
+    {
+      "topic": "net-window",
+      "level": 2,
+      "question": "concept-v1-net-window-2-20-3",
+      "answer": "16",
+      "selected": "32",
+      "difficulty_rationale": "Decode the field before subtracting outstanding bytes.",
+      "worked_steps": [
+        "The scale factor is 2^3 = 8.",
+        "The decoded receive window is 4 × 8 = 32 bytes.",
+        "Subtract 16 outstanding bytes, leaving 16 bytes."
+      ],
+      "choice_feedback": "One possible misunderstanding: Reports the whole window instead of its free space.",
+      "beginner_example": "A TCP connection has negotiated a window scale of 4 for the receiver. A later ACK carries a window field of 4. Decode it by multiplying by 2 to the power of the scale. With 16 bytes in flight and no tighter congestion limit, how many more bytes may be sent?\n\nThe scale factor is 2^4 = 16. The decoded receive window is 4 × 16 = 64 bytes. Subtract 16 outstanding bytes, leaving 48 bytes.",
+      "transfer_prompt": "A sender can have four packets outstanding and already has three in flight. How many more can it send now?",
+      "follow_up": "studio-net-window-3-0",
+      "checks": {
+        "answer_key": true,
+        "selected_choice": true,
+        "worked_steps": true,
+        "beginner_support": true,
+        "misconception_caution": true,
+        "different_representation": true,
+        "context": true,
+        "difficulty": true,
+        "independent_follow_up": true
+      },
+      "seconds": 0.034
+    },
+    {
+      "topic": "net-tcp",
+      "level": 3,
+      "question": "concept-v1-net-tcp-3-20-3",
+      "answer": "2",
+      "selected": "1",
+      "difficulty_rationale": "Account for control sequence space and wraparound.",
+      "worked_steps": [
+        "Starting at 2³² − 2, the 3 data bytes advance the next position by 3.",
+        "FIN consumes one additional position in TCP sequence space.",
+        "Reduce the result modulo 2³²: the next missing byte position is 2."
+      ],
+      "choice_feedback": "One possible misunderstanding: Omits the sequence position consumed by FIN.",
+      "beginner_example": "A TCP sender's next sequence number is 2³² − 2. It sends 4 data bytes followed by a FIN. All are received in sequence. Which acknowledgment number should be sent, using the 32-bit sequence space?\n\nStarting at 2³² − 2, the 4 data bytes advance the next position by 4. FIN consumes one additional position in TCP sequence space. Reduce the result modulo 2³²: the next missing byte position is 3.",
+      "transfer_prompt": "A receiver is waiting for byte 30 and receives byte 31 first. Which number does a cumulative ACK still request?",
+      "follow_up": "concept-v1-net-tcp-3-0-3",
+      "checks": {
+        "answer_key": true,
+        "selected_choice": true,
+        "worked_steps": true,
+        "beginner_support": true,
+        "misconception_caution": true,
+        "different_representation": true,
+        "context": true,
+        "difficulty": true,
+        "independent_follow_up": true
+      },
+      "seconds": 0.034
+    }
+  ],
+  "criteria_passed": 135,
+  "tutor_turns": 90,
+  "median_tutor_ms": 2.19,
+  "p95_tutor_ms": 2.67
+}

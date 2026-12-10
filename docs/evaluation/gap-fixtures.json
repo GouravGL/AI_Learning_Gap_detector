@@ -1,0 +1,83 @@
+{
+  "source": "Synthetic technical validation fixtures",
+  "reviewed_topics": 6,
+  "eligible_topics": 2,
+  "abstained_topics": 4,
+  "baseline_overall_accuracy_cutoff": 0.7,
+  "coverage": 0.3333333333333333,
+  "accuracy_only_ablation": {
+    "false_positive_rate": 0.0,
+    "false_negative_rate": 0.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "confusion_matrix": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "evaluated": 2
+  },
+  "concept_detector": {
+    "false_positive_rate": 0.0,
+    "false_negative_rate": 0.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "confusion_matrix": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "evaluated": 2
+  },
+  "overall_score_baseline": {
+    "false_positive_rate": 0.0,
+    "false_negative_rate": 0.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "confusion_matrix": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "evaluated": 2
+  },
+  "recommendation_relevance": {
+    "reviewed": 2,
+    "mean_precision": 0.775
+  },
+  "misconception_review": {
+    "reviewed": 3,
+    "agreement": 0.6666666666666666
+  },
+  "adaptive_topic_review": {
+    "reviewed": 3,
+    "agreement": 0.6666666666666666
+  },
+  "verification_review": {
+    "reviewed": 2,
+    "agreement": 1.0
+  },
+  "retention_review": {
+    "reviewed": 1,
+    "agreement": 1.0
+  },
+  "scope": "Absent labels are omitted. Held-out response scoring is evaluated here; scheduling and access are covered by workflow tests."
+}

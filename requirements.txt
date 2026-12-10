@@ -1,0 +1,13 @@
+-c constraints-release.txt
+streamlit>=1.51,<2
+pandas>=2.2,<4
+numpy>=1.26,<3
+scipy>=1.13,<2
+scikit-learn>=1.5,<2
+plotly>=5.24,<7
+pydantic>=2.9,<3
+networkx>=3.2,<4
+matplotlib>=3.8,<4
+psycopg2-binary>=2.9.10,<3
+certifi>=2025.1.31
+langgraph>=1,<2

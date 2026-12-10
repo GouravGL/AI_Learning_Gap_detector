@@ -1,0 +1,159 @@
+{
+  "synthetic": true,
+  "provider": "offline",
+  "isolated_cohorts": 5,
+  "parallel_profiles": 3,
+  "completed": 15,
+  "journeys": [
+    {
+      "subject": "C Programming",
+      "concept": "Arrays",
+      "level": "Easy",
+      "viewport": 390,
+      "root_item": "concept-v1-arrays-1-0-3",
+      "independent_item": "concept-v1-arrays-1-1-3",
+      "continuation_item": "concept-v1-arrays-1-0-4",
+      "seconds": 14.3
+    },
+    {
+      "subject": "C Programming",
+      "concept": "Arrays",
+      "level": "Medium",
+      "viewport": 768,
+      "root_item": "concept-v1-arrays-2-0-3",
+      "independent_item": "concept-v1-arrays-2-1-3",
+      "continuation_item": "concept-v1-arrays-2-0-4",
+      "seconds": 13.15
+    },
+    {
+      "subject": "C Programming",
+      "concept": "Arrays",
+      "level": "Hard",
+      "viewport": 1280,
+      "root_item": "concept-v1-arrays-3-20-3",
+      "independent_item": "studio-arrays-31-0",
+      "continuation_item": "concept-v1-arrays-3-20-7",
+      "seconds": 11.6
+    },
+    {
+      "subject": "Python Programming",
+      "concept": "Integer arithmetic",
+      "level": "Easy",
+      "viewport": 390,
+      "root_item": "concept-v1-py-arithmetic-1-20-3",
+      "independent_item": "concept-v1-py-arithmetic-1-0-3",
+      "continuation_item": "concept-v1-py-arithmetic-1-20-7",
+      "seconds": 19.18
+    },
+    {
+      "subject": "Python Programming",
+      "concept": "Range and loops",
+      "level": "Medium",
+      "viewport": 768,
+      "root_item": "concept-v1-py-ranges-2-20-3",
+      "independent_item": "studio-py-ranges-3-0",
+      "continuation_item": "concept-v1-py-ranges-2-20-7",
+      "seconds": 15.29
+    },
+    {
+      "subject": "Python Programming",
+      "concept": "List indexing",
+      "level": "Hard",
+      "viewport": 1280,
+      "root_item": "concept-v1-py-index-3-20-3",
+      "independent_item": "concept-v1-py-index-3-0-3",
+      "continuation_item": "concept-v1-py-index-3-20-7",
+      "seconds": 10.31
+    },
+    {
+      "subject": "Database Management Systems",
+      "concept": "SQL NULL and COUNT",
+      "level": "Easy",
+      "viewport": 390,
+      "root_item": "concept-v1-db-null-1-20-3",
+      "independent_item": "concept-v1-db-null-1-0-3",
+      "continuation_item": "concept-v1-db-null-1-20-7",
+      "seconds": 16.9
+    },
+    {
+      "subject": "Database Management Systems",
+      "concept": "Grouping and aggregation",
+      "level": "Medium",
+      "viewport": 768,
+      "root_item": "concept-v1-db-groups-2-20-3",
+      "independent_item": "studio-db-groups-3-0",
+      "continuation_item": "concept-v1-db-groups-2-20-7",
+      "seconds": 15.82
+    },
+    {
+      "subject": "Database Management Systems",
+      "concept": "Outer joins",
+      "level": "Hard",
+      "viewport": 1280,
+      "root_item": "concept-v1-db-joins-3-20-3",
+      "independent_item": "concept-v1-db-joins-3-0-3",
+      "continuation_item": "concept-v1-db-joins-3-20-7",
+      "seconds": 8.24
+    },
+    {
+      "subject": "Machine Learning",
+      "concept": "Train and test splits",
+      "level": "Easy",
+      "viewport": 390,
+      "root_item": "concept-v1-ml-split-1-20-3",
+      "independent_item": "concept-v1-ml-split-1-0-3",
+      "continuation_item": "concept-v1-ml-split-1-20-7",
+      "seconds": 22.2
+    },
+    {
+      "subject": "Machine Learning",
+      "concept": "Confusion matrices",
+      "level": "Medium",
+      "viewport": 768,
+      "root_item": "concept-v1-ml-errors-2-20-3",
+      "independent_item": "studio-ml-errors-3-0",
+      "continuation_item": "concept-v1-ml-errors-2-20-7",
+      "seconds": 17.89
+    },
+    {
+      "subject": "Machine Learning",
+      "concept": "Nearest neighbors",
+      "level": "Hard",
+      "viewport": 1280,
+      "root_item": "concept-v1-ml-knn-3-20-3",
+      "independent_item": "concept-v1-ml-knn-3-0-3",
+      "continuation_item": "concept-v1-ml-knn-3-20-7",
+      "seconds": 8.61
+    },
+    {
+      "subject": "Computer Networks",
+      "concept": "Units and throughput",
+      "level": "Easy",
+      "viewport": 390,
+      "root_item": "concept-v1-net-bytes-1-20-3",
+      "independent_item": "concept-v1-net-bytes-1-0-3",
+      "continuation_item": "concept-v1-net-bytes-1-20-7",
+      "seconds": 18.31
+    },
+    {
+      "subject": "Computer Networks",
+      "concept": "Sliding windows",
+      "level": "Medium",
+      "viewport": 768,
+      "root_item": "concept-v1-net-window-2-20-3",
+      "independent_item": "studio-net-window-3-0",
+      "continuation_item": "concept-v1-net-window-2-20-7",
+      "seconds": 18.57
+    },
+    {
+      "subject": "Computer Networks",
+      "concept": "TCP byte sequencing",
+      "level": "Hard",
+      "viewport": 1280,
+      "root_item": "concept-v1-net-tcp-3-20-3",
+      "independent_item": "concept-v1-net-tcp-3-0-3",
+      "continuation_item": "concept-v1-net-tcp-3-20-7",
+      "seconds": 14.82
+    }
+  ]
+}

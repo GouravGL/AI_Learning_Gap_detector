@@ -1,0 +1,43 @@
+{
+  "synthetic": true,
+  "checks": [
+    "Student signed in",
+    "Six wrong class answers produced a measured learning gap; awaiting submissions concealed feedback",
+    "Learn From My Mistakes opened the first graded answer with both choices and concept reasoning",
+    "Cancelled a live tutor request before it entered the transcript",
+    "Simpler explanation and distinct worked example appeared in the conversation",
+    "A follow-up doubt used the real local model and preserved the chosen answer",
+    "Compared A and D using the graded item; a relative follow-up moved from solution step 1 to step 2 on the same mistake",
+    "Incorrect independent follow-up changed teaching strategy",
+    "Fresh follow-up answered correctly; eight responses reached BKT and no mastery was awarded",
+    "A Python source-line reply matched the recorded statement and program output",
+    "Selected Python; completed a multi-topic assessment and advanced on request to a different weak concept",
+    "Review and cursor survived sign-out and a new mobile browser; layout verified at three widths",
+    "Authorized teacher saw one correct out of two assignment follow-ups"
+  ],
+  "viewports": [
+    390,
+    768,
+    1280
+  ],
+  "resumed_mobile_background": "rgb(17, 24, 39)",
+  "browser_turn_ms": [
+    1797.9,
+    1298.4
+  ],
+  "focused_browser_turn_ms": {
+    "Compare options A and D": 220.5,
+    "Explain step 1": 219.1,
+    "And the next step?": 211.9,
+    "What happens on line 1?": 204.9
+  },
+  "profile_responses_after_class_review": 8,
+  "class_followups": {
+    "attempts": 2,
+    "correct": 1
+  },
+  "first_two_review_topics": [
+    "py-arithmetic",
+    "py-functions"
+  ]
+}

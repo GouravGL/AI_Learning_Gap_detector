@@ -1,0 +1,10 @@
+.git
+.venv*
+.env*
+runtime
+tests
+docs
+**/__pycache__
+*.zip
+*.pptx
+datasets/demo.sqlite3

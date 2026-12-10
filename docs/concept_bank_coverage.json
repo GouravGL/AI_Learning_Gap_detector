@@ -1,0 +1,1771 @@
+{
+  "level_order": [
+    "Easy",
+    "Medium",
+    "Hard"
+  ],
+  "retired_historical": 680,
+  "unreviewed_teacher_drafts": 0,
+  "totals": {
+    "total": [
+      459,
+      798,
+      492
+    ],
+    "authored": [
+      248,
+      605,
+      303
+    ],
+    "generated": [
+      211,
+      193,
+      189
+    ],
+    "teacher_approved": [
+      0,
+      0,
+      0
+    ],
+    "families": [
+      174,
+      374,
+      181
+    ],
+    "generated_reasoning_groups": 124,
+    "purpose": {
+      "diagnostic": [
+        172,
+        95,
+        25
+      ],
+      "guided": [
+        273,
+        337,
+        199
+      ],
+      "verification": [
+        7,
+        190,
+        127
+      ],
+      "retention": [
+        7,
+        176,
+        141
+      ]
+    }
+  },
+  "generated_families": 133,
+  "bank_family_identifiers": 729,
+  "subjects": {
+    "C Programming": {
+      "total": [
+        173,
+        251,
+        239
+      ],
+      "authored": [
+        113,
+        196,
+        187
+      ],
+      "generated": [
+        60,
+        55,
+        52
+      ],
+      "teacher_approved": [
+        0,
+        0,
+        0
+      ],
+      "families": [
+        53,
+        83,
+        74
+      ],
+      "generated_reasoning_groups": 32,
+      "purpose": {
+        "diagnostic": [
+          63,
+          24,
+          25
+        ],
+        "guided": [
+          100,
+          103,
+          60
+        ],
+        "verification": [
+          5,
+          66,
+          73
+        ],
+        "retention": [
+          5,
+          58,
+          81
+        ]
+      }
+    },
+    "Computer Networks": {
+      "total": [
+        69,
+        143,
+        58
+      ],
+      "authored": [
+        30,
+        111,
+        24
+      ],
+      "generated": [
+        39,
+        32,
+        34
+      ],
+      "teacher_approved": [
+        0,
+        0,
+        0
+      ],
+      "families": [
+        28,
+        81,
+        20
+      ],
+      "generated_reasoning_groups": 22,
+      "purpose": {
+        "diagnostic": [
+          26,
+          19,
+          0
+        ],
+        "guided": [
+          43,
+          58,
+          34
+        ],
+        "verification": [
+          0,
+          31,
+          14
+        ],
+        "retention": [
+          0,
+          35,
+          10
+        ]
+      }
+    },
+    "Database Management Systems": {
+      "total": [
+        74,
+        115,
+        81
+      ],
+      "authored": [
+        35,
+        83,
+        47
+      ],
+      "generated": [
+        39,
+        32,
+        34
+      ],
+      "teacher_approved": [
+        0,
+        0,
+        0
+      ],
+      "families": [
+        32,
+        58,
+        39
+      ],
+      "generated_reasoning_groups": 20,
+      "purpose": {
+        "diagnostic": [
+          27,
+          18,
+          0
+        ],
+        "guided": [
+          43,
+          58,
+          34
+        ],
+        "verification": [
+          2,
+          24,
+          19
+        ],
+        "retention": [
+          2,
+          15,
+          28
+        ]
+      }
+    },
+    "Machine Learning": {
+      "total": [
+        69,
+        153,
+        54
+      ],
+      "authored": [
+        30,
+        121,
+        14
+      ],
+      "generated": [
+        39,
+        32,
+        40
+      ],
+      "teacher_approved": [
+        0,
+        0,
+        0
+      ],
+      "families": [
+        29,
+        85,
+        18
+      ],
+      "generated_reasoning_groups": 27,
+      "purpose": {
+        "diagnostic": [
+          30,
+          15,
+          0
+        ],
+        "guided": [
+          39,
+          60,
+          42
+        ],
+        "verification": [
+          0,
+          33,
+          12
+        ],
+        "retention": [
+          0,
+          45,
+          0
+        ]
+      }
+    },
+    "Python Programming": {
+      "total": [
+        74,
+        136,
+        60
+      ],
+      "authored": [
+        40,
+        94,
+        31
+      ],
+      "generated": [
+        34,
+        42,
+        29
+      ],
+      "teacher_approved": [
+        0,
+        0,
+        0
+      ],
+      "families": [
+        32,
+        67,
+        30
+      ],
+      "generated_reasoning_groups": 23,
+      "purpose": {
+        "diagnostic": [
+          26,
+          19,
+          0
+        ],
+        "guided": [
+          48,
+          58,
+          29
+        ],
+        "verification": [
+          0,
+          36,
+          9
+        ],
+        "retention": [
+          0,
+          23,
+          22
+        ]
+      }
+    }
+  },
+  "concepts": {
+    "arrays": {
+      "subject": "C Programming",
+      "title": "Arrays",
+      "total": [
+        38,
+        45,
+        36
+      ],
+      "authored": [
+        13,
+        25,
+        24
+      ],
+      "generated": [
+        25,
+        20,
+        12
+      ],
+      "teacher_approved": [
+        0,
+        0,
+        0
+      ],
+      "families": [
+        10,
+        13,
+        11
+      ],
+      "generated_reasoning_groups": 10,
+      "purpose": {
+        "diagnostic": [
+          8,
+          6,
+          0
+        ],
+        "guided": [
+          30,
+          26,
+          13
+        ],
+        "verification": [
+          0,
+          7,
+          11
+        ],
+        "retention": [
+          0,
+          6,
+          12
+        ]
+      }
+    },
+    "conditionals": {
+      "subject": "C Programming",
+      "title": "Conditional statements",
+      "total": [
+        16,
+        32,
+        29
+      ],
+      "authored": [
+        11,
+        27,
+        24
+      ],
+      "generated": [
+        5,
+        5,
+        5
+      ],
+      "teacher_approved": [
+        0,
+        0,
+        0
+      ],
+      "families": [
+        4,
+        12,
+        9
+      ],
+      "generated_reasoning_groups": 3,
+      "purpose": {
+        "diagnostic": [
+          6,
+          3,
+          5
+        ],
+        "guided": [
+          10,
+          11,
+          6
+        ],
+        "verification": [
+          0,
+          7,
+          11
+        ],
+        "retention": [
+          0,
+          11,
+          7
+        ]
+      }
+    },
+    "functions": {
+      "subject": "C Programming",
+      "title": "Functions",
+      "total": [
+        19,
+        29,
+        29
+      ],
+      "authored": [
+        14,
+        24,
+        24
+      ],
+      "generated": [
+        5,
+        5,
+        5
+      ],
+      "teacher_approved": [
+        0,
+        0,
+        0
+      ],
+      "families": [
+        7,
+        9,
+        9
+      ],
+      "generated_reasoning_groups": 3,
+      "purpose": {
+        "diagnostic": [
+          9,
+          0,
+          5
+        ],
+        "guided": [
+          10,
+          11,
+          6
+        ],
+        "verification": [
+          0,
+          12,
+          6
+        ],
+        "retention": [
+          0,
+          6,
+          12
+        ]
+      }
+    },
+    "loops": {
+      "subject": "C Programming",
+      "title": "Loops",
+      "total": [
+        19,
+        29,
+        34
+      ],
+      "authored": [
+        14,
+        24,
+        24
+      ],
+      "generated": [
+        5,
+        5,
+        10
+      ],
+      "teacher_approved": [
+        0,
+        0,
+        0
+      ],
+      "families": [
+        7,
+        9,
+        10
+      ],
+      "generated_reasoning_groups": 4,
+      "purpose": {
+        "diagnostic": [
+          9,
+          0,
+          5
+        ],
+        "guided": [
+          10,
+          11,
+          11
+        ],
+        "verification": [
+          0,
+          12,
+          6
+        ],
+        "retention": [
+          0,
+          6,
+          12
+        ]
+      }
+    },
+    "operators": {
+      "subject": "C Programming",
+      "title": "Operators and expressions",
+      "total": [
+        18,
+        30,
+        29
+      ],
+      "authored": [
+        13,
+        25,
+        24
+      ],
+      "generated": [
+        5,
+        5,
+        5
+      ],
+      "teacher_approved": [
+        0,
+        0,
+        0
+      ],
+      "families": [
+        6,
+        10,
+        9
+      ],
+      "generated_reasoning_groups": 3,
+      "purpose": {
+        "diagnostic": [
+          8,
+          1,
+          5
+        ],
+        "guided": [
+          10,
+          11,
+          6
+        ],
+        "verification": [
+          0,
+          7,
+          11
+        ],
+        "retention": [
+          0,
+          11,
+          7
+        ]
+      }
+    },
+    "pointers": {
+      "subject": "C Programming",
+      "title": "Pointers",
+      "total": [
+        18,
+        25,
+        34
+      ],
+      "authored": [
+        13,
+        20,
+        29
+      ],
+      "generated": [
+        5,
+        5,
+        5
+      ],
+      "teacher_approved": [
+        0,
+        0,
+        0
+      ],
+      "families": [
+        6,
+        9,
+        10
+      ],
+      "generated_reasoning_groups": 3,
+      "purpose": {
+        "diagnostic": [
+          8,
+          6,
+          0
+        ],
+        "guided": [
+          10,
+          11,
+          6
+        ],
+        "verification": [
+          0,
+          2,
+          16
+        ],
+        "retention": [
+          0,
+          6,
+          12
+        ]
+      }
+    },
+    "structures": {
+      "subject": "C Programming",
+      "title": "Structures",
+      "total": [
+        28,
+        20,
+        29
+      ],
+      "authored": [
+        23,
+        15,
+        24
+      ],
+      "generated": [
+        5,
+        5,
+        5
+      ],
+      "teacher_approved": [
+        0,
+        0,
+        0
+      ],
+      "families": [
+        8,
+        8,
+        9
+      ],
+      "generated_reasoning_groups": 3,
+      "purpose": {
+        "diagnostic": [
+          8,
+          1,
+          5
+        ],
+        "guided": [
+          10,
+          11,
+          6
+        ],
+        "verification": [
+          5,
+          7,
+          6
+        ],
+        "retention": [
+          5,
+          1,
+          12
+        ]
+      }
+    },
+    "variables": {
+      "subject": "C Programming",
+      "title": "Variables and data types",
+      "total": [
+        17,
+        41,
+        19
+      ],
+      "authored": [
+        12,
+        36,
+        14
+      ],
+      "generated": [
+        5,
+        5,
+        5
+      ],
+      "teacher_approved": [
+        0,
+        0,
+        0
+      ],
+      "families": [
+        5,
+        13,
+        7
+      ],
+      "generated_reasoning_groups": 3,
+      "purpose": {
+        "diagnostic": [
+          7,
+          7,
+          0
+        ],
+        "guided": [
+          10,
+          11,
+          6
+        ],
+        "verification": [
+          0,
+          12,
+          6
+        ],
+        "retention": [
+          0,
+          11,
+          7
+        ]
+      }
+    },
+    "net-prefix": {
+      "subject": "Computer Networks",
+      "title": "IPv4 addressing",
+      "total": [
+        10,
+        34,
+        11
+      ],
+      "authored": [
+        3,
+        24,
+        6
+      ],
+      "generated": [
+        7,
+        10,
+        5
+      ],
+      "teacher_approved": [
+        0,
+        0,
+        0
+      ],
+      "families": [
+        4,
+        18,
+        4
+      ],
+      "generated_reasoning_groups": 4,
+      "purpose": {
+        "diagnostic": [
+          3,
+          6,
+          0
+        ],
+        "guided": [
+          7,
+          16,
+          5
+        ],
+        "verification": [
+          0,
+          5,
+          4
+        ],
+        "retention": [
+          0,
+          7,
+          2
+        ]
+      }
+    },
+    "net-delay": {
+      "subject": "Computer Networks",
+      "title": "Multi-hop latency",
+      "total": [
+        14,
+        23,
+        13
+      ],
+      "authored": [
+        9,
+        18,
+        6
+      ],
+      "generated": [
+        5,
+        5,
+        7
+      ],
+      "teacher_approved": [
+        0,
+        0,
+        0
+      ],
+      "families": [
+        6,
+        14,
+        5
+      ],
+      "generated_reasoning_groups": 4,
+      "purpose": {
+        "diagnostic": [
+          7,
+          2,
+          0
+        ],
+        "guided": [
+          7,
+          9,
+          7
+        ],
+        "verification": [
+          0,
+          7,
+          2
+        ],
+        "retention": [
+          0,
+          5,
+          4
+        ]
+      }
+    },
+    "net-window": {
+      "subject": "Computer Networks",
+      "title": "Sliding windows",
+      "total": [
+        9,
+        32,
+        14
+      ],
+      "authored": [
+        4,
+        25,
+        4
+      ],
+      "generated": [
+        5,
+        7,
+        10
+      ],
+      "teacher_approved": [
+        0,
+        0,
+        0
+      ],
+      "families": [
+        4,
+        18,
+        4
+      ],
+      "generated_reasoning_groups": 4,
+      "purpose": {
+        "diagnostic": [
+          4,
+          5,
+          0
+        ],
+        "guided": [
+          5,
+          13,
+          10
+        ],
+        "verification": [
+          0,
+          7,
+          2
+        ],
+        "retention": [
+          0,
+          7,
+          2
+        ]
+      }
+    },
+    "net-tcp": {
+      "subject": "Computer Networks",
+      "title": "TCP byte sequencing",
+      "total": [
+        23,
+        26,
+        11
+      ],
+      "authored": [
+        8,
+        21,
+        4
+      ],
+      "generated": [
+        15,
+        5,
+        7
+      ],
+      "teacher_approved": [
+        0,
+        0,
+        0
+      ],
+      "families": [
+        8,
+        15,
+        4
+      ],
+      "generated_reasoning_groups": 6,
+      "purpose": {
+        "diagnostic": [
+          6,
+          3,
+          0
+        ],
+        "guided": [
+          17,
+          9,
+          7
+        ],
+        "verification": [
+          0,
+          7,
+          2
+        ],
+        "retention": [
+          0,
+          7,
+          2
+        ]
+      }
+    },
+    "net-bytes": {
+      "subject": "Computer Networks",
+      "title": "Units and throughput",
+      "total": [
+        13,
+        28,
+        9
+      ],
+      "authored": [
+        6,
+        23,
+        4
+      ],
+      "generated": [
+        7,
+        5,
+        5
+      ],
+      "teacher_approved": [
+        0,
+        0,
+        0
+      ],
+      "families": [
+        6,
+        16,
+        3
+      ],
+      "generated_reasoning_groups": 4,
+      "purpose": {
+        "diagnostic": [
+          6,
+          3,
+          0
+        ],
+        "guided": [
+          7,
+          11,
+          5
+        ],
+        "verification": [
+          0,
+          5,
+          4
+        ],
+        "retention": [
+          0,
+          9,
+          0
+        ]
+      }
+    },
+    "db-cardinality": {
+      "subject": "Database Management Systems",
+      "title": "Cross joins",
+      "total": [
+        13,
+        21,
+        16
+      ],
+      "authored": [
+        6,
+        16,
+        11
+      ],
+      "generated": [
+        7,
+        5,
+        5
+      ],
+      "teacher_approved": [
+        0,
+        0,
+        0
+      ],
+      "families": [
+        6,
+        11,
+        8
+      ],
+      "generated_reasoning_groups": 4,
+      "purpose": {
+        "diagnostic": [
+          4,
+          5,
+          0
+        ],
+        "guided": [
+          9,
+          9,
+          5
+        ],
+        "verification": [
+          0,
+          4,
+          5
+        ],
+        "retention": [
+          0,
+          3,
+          6
+        ]
+      }
+    },
+    "db-groups": {
+      "subject": "Database Management Systems",
+      "title": "Grouping and aggregation",
+      "total": [
+        13,
+        21,
+        16
+      ],
+      "authored": [
+        8,
+        14,
+        11
+      ],
+      "generated": [
+        5,
+        7,
+        5
+      ],
+      "teacher_approved": [
+        0,
+        0,
+        0
+      ],
+      "families": [
+        6,
+        11,
+        8
+      ],
+      "generated_reasoning_groups": 4,
+      "purpose": {
+        "diagnostic": [
+          6,
+          3,
+          0
+        ],
+        "guided": [
+          7,
+          11,
+          5
+        ],
+        "verification": [
+          0,
+          6,
+          3
+        ],
+        "retention": [
+          0,
+          1,
+          8
+        ]
+      }
+    },
+    "db-joins": {
+      "subject": "Database Management Systems",
+      "title": "Outer joins",
+      "total": [
+        11,
+        25,
+        19
+      ],
+      "authored": [
+        6,
+        20,
+        7
+      ],
+      "generated": [
+        5,
+        5,
+        12
+      ],
+      "teacher_approved": [
+        0,
+        0,
+        0
+      ],
+      "families": [
+        5,
+        13,
+        8
+      ],
+      "generated_reasoning_groups": 4,
+      "purpose": {
+        "diagnostic": [
+          2,
+          7,
+          0
+        ],
+        "guided": [
+          5,
+          11,
+          12
+        ],
+        "verification": [
+          2,
+          4,
+          3
+        ],
+        "retention": [
+          2,
+          3,
+          4
+        ]
+      }
+    },
+    "db-null": {
+      "subject": "Database Management Systems",
+      "title": "SQL NULL and COUNT",
+      "total": [
+        23,
+        28,
+        14
+      ],
+      "authored": [
+        6,
+        18,
+        9
+      ],
+      "generated": [
+        17,
+        10,
+        5
+      ],
+      "teacher_approved": [
+        0,
+        0,
+        0
+      ],
+      "families": [
+        8,
+        13,
+        7
+      ],
+      "generated_reasoning_groups": 5,
+      "purpose": {
+        "diagnostic": [
+          6,
+          3,
+          0
+        ],
+        "guided": [
+          17,
+          16,
+          5
+        ],
+        "verification": [
+          0,
+          6,
+          3
+        ],
+        "retention": [
+          0,
+          3,
+          6
+        ]
+      }
+    },
+    "db-transactions": {
+      "subject": "Database Management Systems",
+      "title": "Transactions and rollbacks",
+      "total": [
+        14,
+        20,
+        16
+      ],
+      "authored": [
+        9,
+        15,
+        9
+      ],
+      "generated": [
+        5,
+        5,
+        7
+      ],
+      "teacher_approved": [
+        0,
+        0,
+        0
+      ],
+      "families": [
+        7,
+        10,
+        8
+      ],
+      "generated_reasoning_groups": 3,
+      "purpose": {
+        "diagnostic": [
+          9,
+          0,
+          0
+        ],
+        "guided": [
+          5,
+          11,
+          7
+        ],
+        "verification": [
+          0,
+          4,
+          5
+        ],
+        "retention": [
+          0,
+          5,
+          4
+        ]
+      }
+    },
+    "ml-errors": {
+      "subject": "Machine Learning",
+      "title": "Confusion matrices",
+      "total": [
+        13,
+        35,
+        9
+      ],
+      "authored": [
+        8,
+        23,
+        2
+      ],
+      "generated": [
+        5,
+        12,
+        7
+      ],
+      "teacher_approved": [
+        0,
+        0,
+        0
+      ],
+      "families": [
+        6,
+        18,
+        3
+      ],
+      "generated_reasoning_groups": 6,
+      "purpose": {
+        "diagnostic": [
+          8,
+          1,
+          0
+        ],
+        "guided": [
+          5,
+          18,
+          7
+        ],
+        "verification": [
+          0,
+          7,
+          2
+        ],
+        "retention": [
+          0,
+          9,
+          0
+        ]
+      }
+    },
+    "ml-scale": {
+      "subject": "Machine Learning",
+      "title": "Min-max scaling",
+      "total": [
+        10,
+        31,
+        9
+      ],
+      "authored": [
+        5,
+        26,
+        2
+      ],
+      "generated": [
+        5,
+        5,
+        7
+      ],
+      "teacher_approved": [
+        0,
+        0,
+        0
+      ],
+      "families": [
+        5,
+        17,
+        3
+      ],
+      "generated_reasoning_groups": 4,
+      "purpose": {
+        "diagnostic": [
+          5,
+          4,
+          0
+        ],
+        "guided": [
+          5,
+          11,
+          7
+        ],
+        "verification": [
+          0,
+          7,
+          2
+        ],
+        "retention": [
+          0,
+          9,
+          0
+        ]
+      }
+    },
+    "ml-knn": {
+      "subject": "Machine Learning",
+      "title": "Nearest neighbors",
+      "total": [
+        13,
+        30,
+        9
+      ],
+      "authored": [
+        6,
+        25,
+        2
+      ],
+      "generated": [
+        7,
+        5,
+        7
+      ],
+      "teacher_approved": [
+        0,
+        0,
+        0
+      ],
+      "families": [
+        6,
+        17,
+        3
+      ],
+      "generated_reasoning_groups": 5,
+      "purpose": {
+        "diagnostic": [
+          6,
+          3,
+          0
+        ],
+        "guided": [
+          7,
+          11,
+          7
+        ],
+        "verification": [
+          0,
+          7,
+          2
+        ],
+        "retention": [
+          0,
+          9,
+          0
+        ]
+      }
+    },
+    "ml-loss": {
+      "subject": "Machine Learning",
+      "title": "Squared error",
+      "total": [
+        10,
+        27,
+        18
+      ],
+      "authored": [
+        5,
+        22,
+        6
+      ],
+      "generated": [
+        5,
+        5,
+        12
+      ],
+      "teacher_approved": [
+        0,
+        0,
+        0
+      ],
+      "families": [
+        4,
+        16,
+        6
+      ],
+      "generated_reasoning_groups": 5,
+      "purpose": {
+        "diagnostic": [
+          5,
+          4,
+          0
+        ],
+        "guided": [
+          5,
+          9,
+          14
+        ],
+        "verification": [
+          0,
+          5,
+          4
+        ],
+        "retention": [
+          0,
+          9,
+          0
+        ]
+      }
+    },
+    "ml-split": {
+      "subject": "Machine Learning",
+      "title": "Train and test splits",
+      "total": [
+        23,
+        30,
+        9
+      ],
+      "authored": [
+        6,
+        25,
+        2
+      ],
+      "generated": [
+        17,
+        5,
+        7
+      ],
+      "teacher_approved": [
+        0,
+        0,
+        0
+      ],
+      "families": [
+        8,
+        17,
+        3
+      ],
+      "generated_reasoning_groups": 7,
+      "purpose": {
+        "diagnostic": [
+          6,
+          3,
+          0
+        ],
+        "guided": [
+          17,
+          11,
+          7
+        ],
+        "verification": [
+          0,
+          7,
+          2
+        ],
+        "retention": [
+          0,
+          9,
+          0
+        ]
+      }
+    },
+    "py-functions": {
+      "subject": "Python Programming",
+      "title": "Function calls",
+      "total": [
+        12,
+        24,
+        14
+      ],
+      "authored": [
+        7,
+        19,
+        7
+      ],
+      "generated": [
+        5,
+        5,
+        7
+      ],
+      "teacher_approved": [
+        0,
+        0,
+        0
+      ],
+      "families": [
+        5,
+        13,
+        7
+      ],
+      "generated_reasoning_groups": 4,
+      "purpose": {
+        "diagnostic": [
+          5,
+          4,
+          0
+        ],
+        "guided": [
+          7,
+          9,
+          7
+        ],
+        "verification": [
+          0,
+          6,
+          3
+        ],
+        "retention": [
+          0,
+          5,
+          4
+        ]
+      }
+    },
+    "py-arithmetic": {
+      "subject": "Python Programming",
+      "title": "Integer arithmetic",
+      "total": [
+        15,
+        25,
+        10
+      ],
+      "authored": [
+        8,
+        20,
+        5
+      ],
+      "generated": [
+        7,
+        5,
+        5
+      ],
+      "teacher_approved": [
+        0,
+        0,
+        0
+      ],
+      "families": [
+        7,
+        13,
+        5
+      ],
+      "generated_reasoning_groups": 4,
+      "purpose": {
+        "diagnostic": [
+          8,
+          1,
+          0
+        ],
+        "guided": [
+          7,
+          11,
+          5
+        ],
+        "verification": [
+          0,
+          8,
+          1
+        ],
+        "retention": [
+          0,
+          5,
+          4
+        ]
+      }
+    },
+    "py-index": {
+      "subject": "Python Programming",
+      "title": "List indexing",
+      "total": [
+        13,
+        35,
+        12
+      ],
+      "authored": [
+        8,
+        20,
+        5
+      ],
+      "generated": [
+        5,
+        15,
+        7
+      ],
+      "teacher_approved": [
+        0,
+        0,
+        0
+      ],
+      "families": [
+        6,
+        15,
+        6
+      ],
+      "generated_reasoning_groups": 5,
+      "purpose": {
+        "diagnostic": [
+          6,
+          3,
+          0
+        ],
+        "guided": [
+          7,
+          19,
+          7
+        ],
+        "verification": [
+          0,
+          8,
+          1
+        ],
+        "retention": [
+          0,
+          5,
+          4
+        ]
+      }
+    },
+    "py-ranges": {
+      "subject": "Python Programming",
+      "title": "Range and loops",
+      "total": [
+        12,
+        31,
+        12
+      ],
+      "authored": [
+        7,
+        19,
+        7
+      ],
+      "generated": [
+        5,
+        12,
+        5
+      ],
+      "teacher_approved": [
+        0,
+        0,
+        0
+      ],
+      "families": [
+        5,
+        15,
+        6
+      ],
+      "generated_reasoning_groups": 5,
+      "purpose": {
+        "diagnostic": [
+          3,
+          6,
+          0
+        ],
+        "guided": [
+          9,
+          14,
+          5
+        ],
+        "verification": [
+          0,
+          6,
+          3
+        ],
+        "retention": [
+          0,
+          5,
+          4
+        ]
+      }
+    },
+    "py-slices": {
+      "subject": "Python Programming",
+      "title": "Sequence slicing",
+      "total": [
+        22,
+        21,
+        12
+      ],
+      "authored": [
+        10,
+        16,
+        7
+      ],
+      "generated": [
+        12,
+        5,
+        5
+      ],
+      "teacher_approved": [
+        0,
+        0,
+        0
+      ],
+      "families": [
+        9,
+        11,
+        6
+      ],
+      "generated_reasoning_groups": 5,
+      "purpose": {
+        "diagnostic": [
+          4,
+          5,
+          0
+        ],
+        "guided": [
+          18,
+          5,
+          5
+        ],
+        "verification": [
+          0,
+          8,
+          1
+        ],
+        "retention": [
+          0,
+          3,
+          6
+        ]
+      }
+    }
+  }
+}
